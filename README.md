@@ -1,5 +1,5 @@
 # CRUD con Fetch + PHP OOP + MySQL
-**Estudiante:** Alcibiades Chanis · **Grupo:** 1S3122 · **Instructora:** Ing. Irina Fong
+**Estudiante:** Alcibiades Chanis y Jennifer Yau · **Grupo:** 1S3122 · **Instructora:** Ing. Irina Fong
 
 ## Estructura
 ```
